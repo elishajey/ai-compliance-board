@@ -6,6 +6,7 @@
 set -euo pipefail
 
 TARGETS=(board.html index.html news.html items/*.html)
+for f in privacy.html security.html; do [ -f "$f" ] && TARGETS+=("$f"); done
 FOUND=0
 
 check_pattern() {
