@@ -382,8 +382,8 @@
 <style>
   .nw-nomatch { display: none; }
   @supports selector(:has(a)) { .nw-nomatch { display: block; } }
-  body:has(.nw-tg:checked:not(#t1,#t2,#t4,#t0,#t14,#t22,#t5,#t79)) #n0,body:has(#f-std option:checked:not([value=""])) #n0 { display: none; }
-  body:not(:has(.nw-tg:checked:not(#t1,#t2,#t4,#t0,#t14,#t22,#t5,#t79))):has(#f-std option:checked:is([value=""])) .nw-nomatch { display: none; }
+  body:has(.nw-tg:checked:not(#t1,#t2,#t4,#t0,#t14,#t22,#t5,#t79)) #n0,body:has(#f-std option:checked:not([value=""],[value="s2"])) #n0 { display: none; }
+  body:not(:has(.nw-tg:checked:not(#t1,#t2,#t4,#t0,#t14,#t22,#t5,#t79))):has(#f-std option:checked:is([value=""],[value="s2"])) .nw-nomatch { display: none; }
   body:has(.nw-tg:checked:not(#t1,#t0,#t2,#t9,#t35,#t18,#t77)) #n1,body:has(#f-std option:checked:not([value=""],[value="s1"])) #n1 { display: none; }
   body:not(:has(.nw-tg:checked:not(#t1,#t0,#t2,#t9,#t35,#t18,#t77))):has(#f-std option:checked:is([value=""],[value="s1"])) .nw-nomatch { display: none; }
   body:has(.nw-tg:checked:not(#t1,#t0,#t4,#t7,#t5,#t86,#t45)) #n2,body:has(#f-std option:checked:not([value=""],[value="s2"])) #n2 { display: none; }
@@ -584,7 +584,7 @@
     <p class="nw-intro">대한민국 법, 컴플라이언스 주요 히스토리 · Since 2026.09.04</p>
   </header>
   <form class="nw-filter" action="#" autocomplete="off">
-    <label class="nw-field"><span class="nw-flabel">법·컴플라이언스</span><span class="nw-sel"><select id="f-std"><option value="" selected>전체</option><option value="s0">AI 기본법 (19)</option><option value="s1">AI 데이터센터 산업 진흥 특별법 (5)</option><option value="s2">에이전틱 AI 개인정보 처리 안내서 (3)</option><option value="s3">개인정보보호법 (2)</option><option value="s4">국가 AI 안전 생태계 조성 마스터플랜 (2)</option><option value="s5">에이전틱 AI 안전·신뢰 가이드라인 (2)</option><option value="s6">인공지능 활용 서비스 목록 관리 및 공표에 관한 규정 (2)</option><option value="s7">인공지능(AI) 관련 표시·광고 가이드라인 (2)</option><option value="s8">「인공지능서비스 이용자보호법」 제정 추진 (1)</option><option value="s9">고영향 AI 확인·사업자 책무 가이드라인 (1)</option><option value="s10">국가연구개발 AI 연구윤리 가이드 (1)</option><option value="s11">국가정보원 AI 레드티밍 가이드라인 · AI 보안 플레이북 (1)</option><option value="s12">금융분야 AI 에이전트 보안 평가기준 (1)</option><option value="s13">에이전틱 AI 제로트러스트 안내서 (1)</option><option value="s14">인공지능집적단지의 지정 등에 관한 지침 (1)</option><option value="s15">지능형 CCTV 성능시험 제도 (1)</option><option value="s16">한국인터넷진흥원 AI 보안 레드팀 가이드 (1)</option></select></span></label>
+    <label class="nw-field"><span class="nw-flabel">법·컴플라이언스</span><span class="nw-sel"><select id="f-std"><option value="" selected>전체</option><option value="s0">AI 기본법 (19)</option><option value="s1">AI 데이터센터 산업 진흥 특별법 (5)</option><option value="s2">에이전틱 AI 개인정보 처리 안내서 (4)</option><option value="s3">개인정보보호법 (2)</option><option value="s4">국가 AI 안전 생태계 조성 마스터플랜 (2)</option><option value="s5">에이전틱 AI 안전·신뢰 가이드라인 (2)</option><option value="s6">인공지능 활용 서비스 목록 관리 및 공표에 관한 규정 (2)</option><option value="s7">인공지능(AI) 관련 표시·광고 가이드라인 (2)</option><option value="s8">「인공지능서비스 이용자보호법」 제정 추진 (1)</option><option value="s9">고영향 AI 확인·사업자 책무 가이드라인 (1)</option><option value="s10">국가연구개발 AI 연구윤리 가이드 (1)</option><option value="s11">국가정보원 AI 레드티밍 가이드라인 · AI 보안 플레이북 (1)</option><option value="s12">금융분야 AI 에이전트 보안 평가기준 (1)</option><option value="s13">에이전틱 AI 제로트러스트 안내서 (1)</option><option value="s14">인공지능집적단지의 지정 등에 관한 지침 (1)</option><option value="s15">지능형 CCTV 성능시험 제도 (1)</option><option value="s16">한국인터넷진흥원 AI 보안 레드팀 가이드 (1)</option></select></span></label>
     <div class="nw-field">
       <span class="nw-flabel">#태그 <em>여러 개 선택 가능 · 모두 포함한 소식만</em></span>
       <details class="nw-tagbox"><summary>태그 고르기</summary>
@@ -597,9 +597,10 @@
   <ol class="nw-timeline">
     <li class="nw-day" id="n0">
       <h2>2026-12-15 (화) · No.102</h2>
-      <h3>전국민 AI 비서가 오늘 문을 열었다</h3>
-      <p class="nw-sum">‘모두의 AI’가 12월 15일 오전 10시부터 SKT 에이닷올과 카카오 톡톡박사, KT 이음큐브 세 창구에서 열렸습니다.</p>
-      <p class="nw-take"><b>elisha’s take</b> — 에이전트가 연동한 공공·민간 API마다 무엇을 읽고 무엇을 실행하는지 표로 적어 두십시오. 가이드라인이 나오면 최소수집 근거를 그 표로 바로 대야 합니다.</p>
+      <div class="nw-std">'에이전틱 AI 개인정보 처리 안내서'</div>
+      <h3>전국민 AI 비서 「모두의 AI」가 문을 열었다</h3>
+      <p class="nw-sum">개인정보보호위원회가 AI 에이전트 개인정보 처리 안내서를 이달 안에 내놓겠다고 다시 밝혔고, 전국민 AI 비서 「모두의 AI」는 12월 15일 먼저 문을 열었습니다.</p>
+      <p class="nw-take"><b>elisha’s take</b> — 에이전트가 연동한 공공·민간 API마다 무엇을 읽고 무엇을 실행하는지 표로 적어 두십시오. 안내서가 나오면 최소수집 근거를 그 표로 바로 대야 합니다.</p>
       <div class="nw-tags">#한국 #통신사 #플랫폼사 #정부기관 #개인정보보호법 #AI서비스이용자보호법 #AI에이전트 #접근통제</div>
       <details class="nw-more"><summary>자세히 보기</summary>
         <p class="nw-lead">‘모두의 AI’가 12월 15일 오전 10시부터 SKT 에이닷올과 카카오 톡톡박사, KT 이음큐브 세 창구에서 열렸습니다<sub class="tgrade">[T2]</sub>. 올해 공공서비스 31개를 대신 처리하고 내년에 15개를 더합니다<sub class="tgrade">[T2]</sub>. 보안 설계에서 눈에 띄는 대목은 두 가지입니다. 인증과 결제는 에이전트가 대신하지 않고 이용자가 직접 수행하며, 기관 연동은 API 직접 연동으로 실행 권한을 통제합니다<sub class="tgrade">[T2]</sub>. 반면 개인정보보호위원회의 AI 에이전트 개인정보 처리 가이드라인은 아직 나오지 않았습니다. 지난 12월 8일 호에서 ‘이달 중’으로 전한 일정은 12월 14일 백브리핑에서 ‘연말’로 다시 제시됐습니다<sub class="tgrade">[T2]</sub>. 핵심은 접근 통제입니다. 지시를 이행하는 데 꼭 필요한 최소 개인정보에만 닿게 하고, 개발사가 개인정보처리자로서 책임을 지도록 하며, 국외이전 근거도 함께 제시합니다<sub class="tgrade">[T2]</sub>. 같은 대상에 법률이 하나 더 겹칠 참입니다. 방송미디어통신위원회가 ‘AI 서비스 이용자보호법’(가칭)을 준비하고 있습니다. AI 서비스를 생성형·대화형·관계형·에이전트 네 유형으로 나눠 사업자 의무를 차등 부과하고, 이용자에게 접근권과 이용거부권, 설명요구권을 보장하는 안입니다<sub class="tgrade">[T2]</sub>. 가이드라인은 개인정보 축에서, 이 법안은 이용자 보호 축에서 같은 에이전트를 규율하므로 국내 통신·플랫폼 사업자는 두 축의 의무가 어디서 겹치는지부터 정리해야 합니다<sub class="tgrade">[T2]</sub>.</p>
