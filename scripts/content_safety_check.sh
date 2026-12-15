@@ -5,9 +5,17 @@
 # 않아 Pages에 반영되지 않는다.
 set -euo pipefail
 
+shopt -s nullglob
 TARGETS=(board.html index.html news.html items/*.html)
 for f in privacy.html security.html; do [ -f "$f" ] && TARGETS+=("$f"); done
+# 영어판(en/) — 한국어판과 같은 구조
+TARGETS+=(en/*.html en/items/*.html)
 FOUND=0
+
+# 허용하는 스크립트는 언어 선택 파일 하나뿐이다: 이 모양 그대로의 태그만, 그리고 파일 내용은 아래 해시와 같아야 한다.
+# 데이터에서 만들어진 문장에는 여전히 <script> 가 하나도 있으면 안 된다. lang.js 를 고치면 해시도 같이 바꾼다.
+ALLOWED_SCRIPT='<script src="(items/)?assets/lang\.js"></script>'
+LANG_JS_SHA256="50f2ec05d198c51d4fc4af4c132cfe4cd30462b14ea01ade10a10dbce4e56923"
 
 check_pattern() {
   local label="$1" pattern="$2"
@@ -20,7 +28,23 @@ check_pattern() {
   fi
 }
 
-check_pattern "<script> 태그"                              '<script[[:space:]>]'
+hits=""
+for f in "${TARGETS[@]}"; do
+  if sed -E "s#${ALLOWED_SCRIPT}##g" "$f" | grep -qiE '<script[[:space:]>]'; then hits+="$f"$'\n'; fi
+done
+if [ -n "$hits" ]; then
+  echo "[FATAL] <script> 태그 발견(허용된 언어 선택 태그 외):"
+  printf '%s' "$hits" | sed 's/^/  - /'
+  FOUND=1
+fi
+sha256_of() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
+for js in items/assets/lang.js en/items/assets/lang.js; do
+  [ -f "$js" ] || continue
+  if [ "$(sha256_of "$js")" != "$LANG_JS_SHA256" ]; then
+    echo "[FATAL] $js 내용이 허용된 해시와 다릅니다."
+    FOUND=1
+  fi
+done
 check_pattern "인라인 이벤트 핸들러(on*=)"                  '[[:space:]]on[a-zA-Z0-9]+[[:space:]]*='
 check_pattern "javascript:/data:/vbscript: 링크"            '(href|src)[[:space:]]*=[[:space:]]*"[[:space:]]*(javascript|data|vbscript):'
 check_pattern "<iframe>/<object>/<embed>"                    '<(iframe|object|embed)[[:space:]>]'
