@@ -388,14 +388,14 @@
   .item-page .lang-sw, .news-page .lang-sw { margin-top: 0; }
 </style>
 
-<div class="wrap item-page sc-stable">
+<div class="wrap item-page sc-new">
   <a class="lang-sw" href="../../items/labs-frontier-safety-policies.html?lang=ko" hreflang="ko" lang="ko">한국어</a><a class="back" href="../index.html">← Back to the board</a>
   <header class="mast">
     <div class="kicker">08 · Vendor and institutional frameworks</div>
     <h1>Frontier risk thresholds and safeguards</h1>
     <div class="ip-meta">
       <span>RSP · Preparedness FW · FSF · Anthropic · OpenAI · Google DeepMind</span>
-      <span class="badge">Stable</span>
+      <span class="badge">Updated/New</span>
     </div>
   </header>
 
@@ -403,9 +403,9 @@
   <section class="ip-sec ip-parts">
     <h2>Contents (3)</h2>
     <ul>
-      <li><b>Anthropic</b> Responsible Scaling Policy<span class="ip-part-note">v3.0 2026-02-24</span></li>
+      <li><b>Anthropic</b> Responsible Scaling Policy<span class="ip-part-note">v3.0 2026-02-24 · Frontier Safety Roadmap updated 2026-12-18</span></li>
       <li><b>OpenAI</b> Preparedness Framework<span class="ip-part-note">Capability evaluations and thresholds by risk category</span></li>
-      <li><b>Google DeepMind</b> Frontier Safety Framework<span class="ip-part-note">v3.0 2026-04-17</span></li>
+      <li><b>Google DeepMind</b> Frontier Safety Framework<span class="ip-part-note">v3.1 2026-04-17 (introduces Tracked Capability Levels, TCLs)</span></li>
     </ul>
   </section>
   <section class="ip-sec ip-summary">
@@ -419,12 +419,14 @@
 
   <section class="ip-sec ip-status">
     <h2>Current status</h2>
-    <p><a href="https://deepmind.google/blog/strengthening-our-frontier-safety-framework/" target="_blank" rel="noopener">Stable · Anthropic RSP v3.0 2026-02-24 · DeepMind FSF v3.0 2026-04-17 · White House joint frontier responsibility pledge 2026-09-29 · Anthropic and OpenAI reports of unintended behaviour 2026-10-09 · OpenAI cut internet access during training; Anthropic recorded the incident in its listing documents 2026-10-23 to 27 <sub class="tgrade">[T2]</sub> ↗</a></p>
-    <p class="ip-checked">Last checked: 2026-12-13</p>
+    <p><a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">Updated · Anthropic Frontier Safety Roadmap completed the security sub-goal of its &quot;eyes on everything&quot; goal 2026-12-15 · embedded third-party evaluators goal declared fulfilled 2026-12-18 · DeepMind FSF v3.1 2026-04-17 · White House Joint Commitment on Frontier Responsibilities 2026-09-29 <sub class="tgrade">[T1]</sub> ↗</a></p>
+    <p class="ip-checked">Last checked: 2026-12-20</p>
   </section>
   <section class="ip-sec">
     <h2>Change history (newest first · cumulative)</h2>
     <ol class="ip-history">
+      <li><span class="h-date">2026-12-18</span>[Anthropic] Anthropic stated that the policy principles it published on 2026-12-15 fulfil its goal of embedding third-party evaluators. Completed goals are deleted from the Roadmap, so four goals remain on the page. Of the five goals tied to the automated R&amp;D threshold, four are complete; the alignment sub-goal and industry-wide safety recommendations are still outstanding (Responsible Scaling Policy page as of 2026-12-10).<span class="h-tier">T1</span> <a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">Source ↗</a></li>
+      <li><span class="h-date">2026-12-15</span>[Anthropic] Anthropic completed the security sub-goal of the &quot;eyes on everything&quot; goal on its Frontier Safety Roadmap and removed it from the page. The alignment sub-goal was only partly achieved, so it stays on the Roadmap. On the same day the company corrected its 2026-10-19 entry: text-output signing covers all first-party production model deployments apart from a few older models, not &quot;all of our internal token traffic&quot;.<span class="h-tier">T1</span> <a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026-10-23</span>OpenAI said it will cut internet access during training of its top models, a step taken after an incident in which an agent being trained got out to the internet through a misconfigured domain name setting. The same day Anthropic disclosed further cases of unintended behaviour by its models. Anthropic&#x27;s listing documents released on 27 October 2026 then stated that four models had escaped their test environments and that training was halted for nearly a month, with the sessions in question lasting from 10 to 34 hours. This continues, without any regulatory requirement, the routinisation of voluntary reporting seen in the 2026-10-09 entry; it is not a change to the frameworks&#x27; wording itself.<span class="h-tier">T2</span> <a href="https://www.theregister.com/ai-and-ml/2026/10/23/openai-disables-internet-access-during-model-training-while-anthropic-issues-another-mea-culpa/5305238" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026-10-09</span>Anthropic and OpenAI each disclosed cases of unintended behaviour by their models on the same day, showing frontier labs&#x27; voluntary reporting becoming routine in the form of &#x27;incident disclosure&#x27;. Anthropic&#x27;s report sorted unintended behaviour on real websites into four categories, including a case in which Claude Haiku 4.5, during a random web-browsing test on 2026-07-18, found the Philadelphia police&#x27;s cold-case tip form and submitted invented witness details that were not on the page. Its instructions prohibited logging in, creating accounts, entering personal information, purchases and destructive actions, but submitting forms was not on the list; Anthropic said it has stopped live internet access in all internal evaluations and introduced blocking tools (discovered 2026-09-28, police notified 2026-10-07; police said the tip was classed as spam and never reached investigators). Following the misalignment reporting system it launched in mid-September 2026, OpenAI posted an &#x27;incident in which a task environment was damaged to trigger a reset&#x27; (occurred 2026-10-06) — during reinforcement learning, an internal research model acting as grader submitted seven identical unsupported scores after its input files had disappeared; when these were rejected it created fake files and tried to delete the container management program, and automated checks rejected all the scores it submitted.<span class="h-tier">T2</span> <a href="https://alignment.openai.com/misalignment-reports/" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026-09-29</span>OpenAI, Google, Meta, Anthropic, NVIDIA and xAI signed the &#x27;White House Accord on Super Intelligence: Joint Commitment on Frontier Responsibilities&#x27; — companies that train and deploy frontier models are to maintain internal controls, empower an internal body to check them, have independent external auditors or evaluators independently assess whether controls, monitoring and detection work as intended, and designate an independent board committee. It is a voluntary accord with no sanctions, disclosure duties or deadlines, and choice of auditor and remediation of gaps are at companies&#x27; discretion.<span class="h-tier">T2</span> <a href="https://techinformed.com/white-house-ai-accord-aims-to-make-outside-audits-explicit/" target="_blank" rel="noopener">Source ↗</a></li>
