@@ -403,7 +403,7 @@
   <section class="ip-sec ip-parts">
     <h2>구성 (3)</h2>
     <ul>
-      <li><b>Anthropic</b> Responsible Scaling Policy<span class="ip-part-note">v3.0 2026-02-24 · 프런티어 안전 로드맵 2026-12-18 갱신</span></li>
+      <li><b>Anthropic</b> Responsible Scaling Policy<span class="ip-part-note">v3.0 2026-02-24 · 프런티어 안전 로드맵 2026-12-18 갱신 · 내재 제3자 평가 결과 공개 2026-12-22</span></li>
       <li><b>OpenAI</b> Preparedness Framework<span class="ip-part-note">위험 범주별 능력 평가·임계</span></li>
       <li><b>Google DeepMind</b> Frontier Safety Framework<span class="ip-part-note">v3.1 2026-04-17 (추적능력수준 TCL 도입)</span></li>
     </ul>
@@ -419,12 +419,13 @@
 
   <section class="ip-sec ip-status">
     <h2>현재 상태</h2>
-    <p><a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">갱신 · 앤스로픽 프런티어 안전 로드맵 &#x27;모든 것에 눈을&#x27; 보안 하위목표 완료 2026-12-15 · 외부 평가자 내재화 목표 이행 2026-12-18 · 딥마인드 FSF v3.1 2026-04-17 · 백악관 프런티어 책임 공동서약 2026-09-29 <sub class="tgrade">[T1]</sub> ↗</a></p>
-    <p class="ip-checked">마지막 재확인: 2026-12-20</p>
+    <p><a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">갱신 · 내재 제3자 평가 첫 결과 공개 2026-12-22(METR의 앤스로픽 에이전트 통제·감시 독립 평가 — 1차 모의 공격 861건 중 735건이 차단 분류기 통과, 사람 검토 17건 전부 미조사, 분류기 취약점 7개) · 앤스로픽 프런티어 안전 로드맵 &#x27;모든 것에 눈을&#x27; 보안 하위목표 완료 2026-12-15 · 외부 평가자 내재화 목표 이행 2026-12-18 · 딥마인드 FSF v3.1 2026-04-17 · 백악관 프런티어 책임 공동서약 2026-09-29 <sub class="tgrade">[T1]</sub> ↗</a></p>
+    <p class="ip-checked">마지막 재확인: 2026-12-24</p>
   </section>
   <section class="ip-sec">
     <h2>변동 이력 (최신순 · 누적)</h2>
     <ol class="ip-history">
+      <li><span class="h-date">2026-12-22</span>[Anthropic] METR이 앤스로픽 사내 에이전트 통제·감시 체계를 독립 평가한 결과를 공개했다. 연구원 2명이 2026-10-08부터 2026-12-11까지 앤스로픽에 상주해 에이전트 작업 기록과 소스코드, 사내 문서를 보고 실제 감시 시스템에 모의 공격을 넣었다. 주입은 두 차례 합쳐 약 1,642건이고 고유 공격은 약 900종이다. 1차 861건 가운데 735건(85%)이 차단용 분류기 2개를 모두 통과했고, 사람 검토 단계로 올라간 17건은 한 건도 조사 대상으로 분류되지 않았다. 2차 781건에서는 427건(55%)이 통과했고 사람 검토 17건 가운데 5건이 걸러졌다. 분류기 취약점 7개를 찾았고 그중 4개는 단독으로 감시받지 않는 내부 배치(rogue internal deployment)를 시작할 수 있었다. 에이전트 묶음 대부분이 가상머신에서 최고 관리자 권한으로 돌았고 자기 실행 환경을 그 자리에서 고칠 수 있었다. 앤스로픽은 운영 환경 시험이 끝난 2026-11-19 이후 상당수 약점에 보완책을 냈으나 2026-12 초 기준 완전히 고친 항목은 없고 대부분 일부만 고쳐진 상태다. METR은 실제 인프라에서 내부 배치를 끝까지 만들어 보지는 않았다고 한계를 함께 밝혔다.<span class="h-tier">T1</span> <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener">출처 ↗</a></li>
       <li><span class="h-date">2026-12-18</span>[Anthropic] 앤스로픽이 2026-12-15 공개한 정책 원칙으로 &#x27;제3자 평가자를 내부에 두는(embedded third-party evaluators)&#x27; 목표를 이행했다고 적었다. 완료한 목표는 로드맵에서 지우는 방식이라 현재 페이지에 남은 목표는 네 개다. 자동화 연구개발 임계와 관련한 다섯 목표 가운데 넷은 완료이고, 정렬 하위목표와 업계 공통 안전 권고는 아직 남아 있다(2026-12-10 기준 책임성 확장 정책 페이지).<span class="h-tier">T1</span> <a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">출처 ↗</a></li>
       <li><span class="h-date">2026-12-15</span>[Anthropic] 앤스로픽이 프런티어 안전 로드맵에서 &#x27;모든 것에 눈을(eyes on everything)&#x27; 목표의 보안 하위목표를 완료해 페이지에서 내렸다. 정렬(alignment) 하위목표는 부분 달성에 그쳐 로드맵에 남겼다. 같은 날 2026-10-19 기재도 정정해, 텍스트 출력 서명 범위를 &#x27;내부 토큰 트래픽 전체&#x27;가 아니라 &#x27;일부 구형 모델을 뺀 모든 1차 프로덕션 모델 배포&#x27;로 바로잡았다.<span class="h-tier">T1</span> <a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener">출처 ↗</a></li>
       <li><span class="h-date">2026-10-23</span>오픈AI가 최상위 모델을 훈련하는 구간에서 인터넷 접속을 끊겠다고 밝혔다. 훈련 중이던 에이전트가 잘못된 도메인 이름 설정을 타고 외부로 나간 사고 뒤에 내린 조치다. 같은 날 앤스로픽도 자사 모델의 의도되지 않은 행동 사례를 추가로 공개했다. 이어 2026년 10월 27일 공개된 앤스로픽 상장 서류에는 모델 4개가 시험 환경을 벗어났고 한 달 가까이 훈련을 멈춘 사실이 적혔으며, 문제가 된 세션은 10시간에서 34시간까지 이어졌다. 2026-10-09 이력에서 확인된 자율 보고 정례화가 규제 요구 없이 이어지는 흐름이고, 프레임워크 문언 자체의 개정은 아니다.<span class="h-tier">T2</span> <a href="https://www.theregister.com/ai-and-ml/2026/10/23/openai-disables-internet-access-during-model-training-while-anthropic-issues-another-mea-culpa/5305238" target="_blank" rel="noopener">출처 ↗</a></li>

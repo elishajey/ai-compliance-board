@@ -388,14 +388,14 @@
   .item-page .lang-sw, .news-page .lang-sw { margin-top: 0; }
 </style>
 
-<div class="wrap item-page sc-stable">
+<div class="wrap item-page sc-new">
   <a class="lang-sw" href="../en/items/vendor-google-saif.html?lang=en" hreflang="en" lang="en">English</a><a class="back" href="../index.html">← 보드로 돌아가기</a>
   <header class="mast">
     <div class="kicker">08 · 벤더·기관 프레임워크</div>
     <h1>Secure AI Framework</h1>
     <div class="ip-meta">
       <span>Google SAIF · Google</span>
-      <span class="badge">유지</span>
+      <span class="badge">갱신/신규</span>
     </div>
   </header>
 
@@ -411,12 +411,13 @@
 
   <section class="ip-sec ip-status">
     <h2>현재 상태</h2>
-    <p><a href="https://saif.google/focus-on-agents" target="_blank" rel="noopener">유지 · SAIF 2.0 「Focus on Agents」 — 에이전트 보안 맵 공개 <sub class="tgrade">[T2]</sub> ↗</a></p>
-    <p class="ip-checked">마지막 재확인: 2026-12-20</p>
+    <p><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">갱신 · 보안 감독 에이전트 공개 2026-12-21(도구 호출 실행 전 검사 계층, Antigravity Auto 모드·Gemini 앱 코드 실행 우선 적용) · SAIF 2.0 「Focus on Agents」 에이전트 보안 맵 공개 <sub class="tgrade">[T1]</sub> ↗</a></p>
+    <p class="ip-checked">마지막 재확인: 2026-12-24</p>
   </section>
   <section class="ip-sec">
     <h2>변동 이력 (최신순 · 누적)</h2>
     <ol class="ip-history">
+      <li><span class="h-date">2026-12-21</span>구글 딥마인드가 자율 에이전트의 도구 호출을 실행 전에 가로채 검사하는 보안 감독 에이전트를 공개했다. 판정은 결정적 코드가 맡아 보호 경로와 소프트웨어 패키지, 민감정보, 접속 대상지를 확인하고, 사용자 의도를 따지거나 스크립트를 해석해야 할 때만 언어모델을 부른다. 결과는 허용·차단·사용자 승인 요청 세 가지이며 각 판정은 근거가 된 규칙까지 거슬러 올라간다. 구글 내부 개발자 동작 수천만 건에 이미 적용돼 있고, 개별 사용자 대상 첫 적용처는 Antigravity의 Auto 모드와 Gemini 앱의 코드 실행이다. 구글은 외부 공개 공격 프레임워크 시험에서 단일 AI 감시자보다 성공한 공격이 약 4분의 1로 줄었고, Gray Swan 평가에서 기존 안전장치만 쓸 때보다 프롬프트 인젝션 성공이 약 3분의 1로 줄었다고 밝혔다. 내부 운용에서는 정상 동작의 약 99%가 끊기지 않고 통과했다.<span class="h-tier">T1</span> <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">출처 ↗</a></li>
       <li><span class="h-date">2026</span>SAIF 2.0 「Focus on Agents」 공개 — 에이전트를 애플리케이션·인지 / 추론 코어 / 오케스트레이션 / 응답 렌더링 4개 구성요소로 분해한 &#x27;에이전트 보안 맵&#x27;을 추가하고, 자율성·도구 권한·메모리 중독·멀티에이전트 상호작용 위험과 각 노드의 대응 통제를 매핑. 핵심 요구는 &#x27;에이전트에는 명확한 인간 통제자가 있어야 하고, 권한은 좁게 제한되며, 행동과 계획은 관측 가능해야 한다&#x27;. 기반 위험 데이터는 CoSAI에 기증돼 CoSAI-RM으로 공개됨(2025-09-16). 정확한 공개 일자는 집계 매체 기준 2026년 초 — 원문 재확인 필요<span class="h-tier">T2</span> <a href="https://saif.google/focus-on-agents" target="_blank" rel="noopener">출처 ↗</a></li>
       <li><span class="h-date">2023-06</span>발표<span class="h-tier">T1</span> <a href="https://saif.google/" target="_blank" rel="noopener">출처 ↗</a></li>
     </ol>

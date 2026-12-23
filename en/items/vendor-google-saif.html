@@ -388,14 +388,14 @@
   .item-page .lang-sw, .news-page .lang-sw { margin-top: 0; }
 </style>
 
-<div class="wrap item-page sc-stable">
+<div class="wrap item-page sc-new">
   <a class="lang-sw" href="../../items/vendor-google-saif.html?lang=ko" hreflang="ko" lang="ko">한국어</a><a class="back" href="../index.html">← Back to the board</a>
   <header class="mast">
     <div class="kicker">08 · Vendor and institutional frameworks</div>
     <h1>Secure AI Framework</h1>
     <div class="ip-meta">
       <span>Google SAIF · Google</span>
-      <span class="badge">Stable</span>
+      <span class="badge">Updated/New</span>
     </div>
   </header>
 
@@ -411,12 +411,13 @@
 
   <section class="ip-sec ip-status">
     <h2>Current status</h2>
-    <p><a href="https://saif.google/focus-on-agents" target="_blank" rel="noopener">Stable · SAIF 2.0 &#x27;Focus on Agents&#x27; — agent security map released <sub class="tgrade">[T2]</sub> ↗</a></p>
-    <p class="ip-checked">Last checked: 2026-12-20</p>
+    <p><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">Updated · Security oversight agent released 2026-12-21 (a pre-execution check layer for tool calls, rolled out first to Antigravity Auto mode and code execution in the Gemini app) · SAIF 2.0 「Focus on Agents」 agent security map released <sub class="tgrade">[T1]</sub> ↗</a></p>
+    <p class="ip-checked">Last checked: 2026-12-24</p>
   </section>
   <section class="ip-sec">
     <h2>Change history (newest first · cumulative)</h2>
     <ol class="ip-history">
+      <li><span class="h-date">2026-12-21</span>Google DeepMind released a security oversight agent that intercepts and checks an autonomous agent&#x27;s tool calls before they run. Deterministic code makes the decision, checking protected paths, software packages, sensitive data and network destinations, and a language model is consulted only when the agent must judge user intent or interpret a script. The verdict is one of three outcomes — allow, block, or ask the user for approval — and each verdict can be traced back to the rule behind it. It already covers tens of millions of internal developer actions at Google, and the first rollout to individual users is Antigravity&#x27;s Auto mode and code execution in the Gemini app. Google reported that in testing with an external open-source attack framework, successful attacks fell to roughly a quarter of those seen with a single AI monitor, and that in Gray Swan evaluations successful prompt injections fell to roughly a third of those seen with existing safeguards alone. In internal operation, about 99% of benign actions passed without interruption.<span class="h-tier">T1</span> <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026</span>SAIF 2.0 &#x27;Focus on Agents&#x27; released — adds an &#x27;agent security map&#x27; breaking agents into four components (application and perception / reasoning core / orchestration / response rendering), mapping risks of autonomy, tool permissions, memory poisoning and multi-agent interaction to controls for each node. Its core requirements: &#x27;agents must have well-defined human controllers, their powers must be carefully limited, and their actions and planning must be observable&#x27;. The underlying risk data was donated to CoSAI and published as CoSAI-RM (2025-09-16). The exact release date is early 2026 per aggregator outlets — needs checking against the original<span class="h-tier">T2</span> <a href="https://saif.google/focus-on-agents" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2023-06</span>Released<span class="h-tier">T1</span> <a href="https://saif.google/" target="_blank" rel="noopener">Source ↗</a></li>
     </ol>
