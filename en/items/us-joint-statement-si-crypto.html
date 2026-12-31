@@ -12,7 +12,7 @@
   }
 </style>
 <title>AI SEC Compliance Dashboard</title>
-<meta name="description" content="A board tracking 153 AI security and privacy standards, frameworks and related laws (NIST, MITRE, OWASP, ISO and more), grouped into 8 modules by issuer, with each one marked updated, draft or stable, plus a summary, full text and change history for each">
+<meta name="description" content="A board tracking 154 AI security and privacy standards, frameworks and related laws (NIST, MITRE, OWASP, ISO and more), grouped into 8 modules by issuer, with each one marked updated, draft or stable, plus a summary, full text and change history for each">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/home.png">
 <link rel="alternate" hreflang="ko" href="../../items/us-joint-statement-si-crypto.html">
@@ -388,7 +388,7 @@
   .item-page .lang-sw, .news-page .lang-sw { margin-top: 0; }
 </style>
 
-<div class="wrap item-page sc-stable">
+<div class="wrap item-page sc-new">
   <a class="lang-sw" href="../../items/us-joint-statement-si-crypto.html?lang=ko" hreflang="ko" lang="ko">한국어</a><a class="back" href="../index.html">← Back to the board</a>
   <header class="mast">
     <div class="kicker">05 · US government and non-profits</div>
@@ -396,7 +396,7 @@
     <div class="ip-meta">
       <span>Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (2026-12-02) + NSA advisory · US Office of the National Cyber Director (ONCD) · National Security Agency (NSA) · Cybersecurity and Infrastructure Security Agency (CISA)</span>
       <span>Joint government guidance and advisories › Advisory</span>
-      <span class="badge">Stable</span>
+      <span class="badge">Updated/New</span>
     </div>
   </header>
 
@@ -412,12 +412,13 @@
 
   <section class="ip-sec ip-status">
     <h2>Current status</h2>
-    <p><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener">Stable · joint statement and NSA advisory issued 2026-12-02 — disclose a cryptographic discovery privately reported by superintelligence companies and call for an immediate speed-up of the move to post-quantum cryptography for national security systems · OpenAI and Anthropic disclosures confirmed 2026-12-05 (independent discoveries, standards unaffected, own migration in H1 2027, industry pledge signed) <sub class="tgrade">[T2]</sub> ↗</a></p>
-    <p class="ip-checked">Last checked: 2026-12-24</p>
+    <p><a href="https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition" target="_blank" rel="noopener">Updated · Joint statement and National Security Agency advisory issued 2026-12-02 — disclosure of a cryptographic finding that a superintelligence company had reported privately, and a call to accelerate the move of national security systems to post-quantum cryptography immediately · OpenAI and Anthropic confirmed publicly 2026-12-05 · National Institute of Standards and Technology accelerated its transition timeline 2026-12-30 — P-256 and Ed25519 deprecated now and disallowed after 2027-12-31; RSA and curves of P-384 and above deprecated after 2028-12-31 and planned to be disallowed after 2032-12-31 <sub class="tgrade">[T1]</sub> ↗</a></p>
+    <p class="ip-checked">Last checked: 2026-12-31</p>
   </section>
   <section class="ip-sec">
     <h2>Change history (newest first · cumulative)</h2>
     <ol class="ip-history">
+      <li><span class="h-date">2026-12-30</span>The U.S. National Institute of Standards and Technology (NIST) moved up its cryptographic algorithm transition schedule and published a new web page listing the status of each approved algorithm and the date its status changes. The page states that its statuses and dates supersede the transition guidelines in SP 800-131A and NIST IR 8547. Elliptic curves below 384 bits, including P-256 and Ed25519, are deprecated immediately, and after 2027-12-31 their use is disallowed except for verifying signatures and recomputing keys for information already protected. The remaining quantum-vulnerable public-key algorithms, including RSA and elliptic curves of P-384 and above, are deprecated after 2028-12-31 and are planned to be generally disallowed after 2032-12-31. Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are already disallowed. The replacement algorithms named are ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205). The move supports a follow-up joint statement by the Office of the Director of National Intelligence, the Office of the National Cyber Director, the National Security Agency, the Cybersecurity and Infrastructure Security Agency and NIST, and the institute said it still has confidence in its own post-quantum cryptography standards.<span class="h-tier">T1</span> <a href="https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026-12-05</span>OpenAI and Anthropic confirmed that they each independently found the cryptographic vulnerability behind the joint statement. It emerged in recent months while testing unreleased models, and they said the weakness lies in the underlying mathematics and has existed from the start. They did not say which algorithms are affected, whether a quantum computer is needed to exploit it, or what an attack would cost. Both said the NIST post-quantum cryptography standards are unaffected and there is no immediate threat to ordinary users. They will move their own systems to post-quantum cryptography by H1 2027, starting with critical systems, will not disclose how or when the discovery was made, and will add safeguards so their models do not help develop new attacks on widely used cryptography. The same day they signed an industry pledge supporting faster migration to the standards, together with Amazon, Apple, Google, Microsoft and others. They drew a line between this and Anthropic&#x27;s lattice cryptography papers published on 2026-12-01. Mozilla said it understands there has been significant progress in classical cryptanalysis against at least one widely used public-key scheme, but that it has not been told the details of the discovery.<span class="h-tier">T2</span> <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026-12-02</span>The US Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency issued a joint statement. It says frontier models from US superintelligence companies have solved some unsolved mathematical problems and that the results affect cryptographic systems. Companies have informed the authorities of discoveries affecting the security of some cryptography now in use, and after consultation the agencies assessed this is not an immediate, widespread threat. It names as tasks speeding up the move to post-quantum cryptography under Executive Order 14412 and coordination with superintelligence developers, cloud providers, chip makers and infrastructure operators.<span class="h-tier">T1</span> <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener">Source ↗</a></li>
       <li><span class="h-date">2026-12-02</span>The US National Security Agency issued an advisory telling owners, operators and suppliers of national security systems to speed up the move to post-quantum cryptography immediately. Immediate actions: identify systems using vulnerable algorithms, apply post-quantum cryptography through software and firmware updates, and deal with the risk of legacy systems. It cites adversaries collecting ciphertext now to decrypt later. It instructs finding and removing cryptographic methods not on the government-approved list, but does not say those algorithms have been broken.<span class="h-tier">T1</span> <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener">Source ↗</a></li>
